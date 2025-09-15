@@ -38,7 +38,10 @@ pip install -U langchain-google-genai google-genai python-dotenv
 ```bash
 python agent.py caminho/para/seu_arquivo.py
 ```
-Obs: Este projeto contém um módulo de exemplo (juros_compostos.py) para teste. Basta executar python agent.py juros_compostos.py
+Obs: Este projeto contém um módulo de exemplo (juros_compostos.py) para teste. Basta executar:
+```bash
+python agent.py juros_compostos.py
+```
 
 6. Saída: um arquivo `test_seu_arquivo.py` será criado na mesma pasta do arquivo de entrada.
 
